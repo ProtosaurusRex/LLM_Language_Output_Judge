@@ -1,6 +1,6 @@
 # LLM Judge: Linguistic Quality Evaluation for Medical Dialogues
 
-This application evaluates the linguistic quality of medical dialogues in multiple languages using local LLM models (llama3, mistral) via Ollama. It uses a multi-judge consensus approach to provide robust, reliable scores.
+This application evaluates the linguistic quality of synthetic dialogues in multiple ASEAN languages using local LLM models (llama3, mistral) via Ollama. It uses a multi-judge consensus approach to provide robust, reliable scores.
 
 ## Overview
 
